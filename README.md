@@ -32,6 +32,7 @@ Wer zuerst genug Runden gewinnt, gewinnt das Match.
 - **Map-Editor**: eigene Arenen bauen, testen und in Solo und Multiplayer spielen
 - Fässer, Fallen, Laser, Powerups und Schränke zum Verstecken
 - Tasten frei belegbar, Maus-Empfindlichkeit einstellbar
+- **Auto-Update**: Beim Start prüft das Spiel, ob es eine neue Version gibt, lädt sie und startet neu. Du musst nie wieder etwas herunterladen.
 
 | Glücksrad | Finisher |
 |---|---|
@@ -43,6 +44,8 @@ Wer zuerst genug Runden gewinnt, gewinnt das Match.
 2. Zip entpacken, alle Dateien im selben Ordner lassen
 3. `BOOMROUND.exe` starten
    (Falls Windows SmartScreen meckert: *Weitere Informationen* → *Trotzdem ausführen*)
+4. Ab jetzt aktualisiert sich das Spiel beim Start von selbst.
+   Tipp: Den Ordner nicht unter *Programme* entpacken, sondern z. B. auf dem Desktop, damit das Update schreiben darf.
 
 ### Mit Freunden spielen
 
