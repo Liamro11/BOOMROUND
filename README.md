@@ -64,13 +64,6 @@ Wer zuerst genug Runden gewinnt, gewinnt das Match.
 
 Alles lässt sich unter **Optionen → Tasten belegen** ändern.
 
-## 🛠️ Wie funktioniert der Multiplayer?
-
-Alle Spieler verbinden sich mit einem kleinen Relay-Server, der die Daten zwischen ihnen weiterleitet.
-Dadurch funktioniert es auch hinter jedem Router, ohne dass irgendwer etwas einstellen muss.
-Die aktuelle Server-Adresse steht in [`relay.txt`](relay.txt). Der Server trägt sie dort automatisch ein,
-und das Spiel holt sie sich beim Start.
-
 ---
 
 <div align="center">
